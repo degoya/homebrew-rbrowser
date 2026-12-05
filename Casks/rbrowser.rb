@@ -5,15 +5,15 @@
 # The archives are those scripts/package-macos.sh writes and release.yml's `macos` job publishes
 # (RB-090-80); a release without them writes no cask.
 cask "rbrowser" do
-  version "0.9.15"
+  version "0.9.16"
 
   on_arm do
-    url "https://github.com/degoya/rBrowser/releases/download/v0.9.15/rbrowser-0.9.15-macos-aarch64.zip"
-    sha256 "0b33df2afb3059c672124f9fbef3134d51a24a5aa8d9343150395c8c5f779aa0"
+    url "https://github.com/degoya/rBrowser/releases/download/v0.9.16/rbrowser-0.9.16-macos-aarch64.zip"
+    sha256 "15b559113f70271aaabc4d230ec624aa188b55b7da9b79cbee2a780191981f97"
   end
   on_intel do
-    url "https://github.com/degoya/rBrowser/releases/download/v0.9.15/rbrowser-0.9.15-macos-x86_64.zip"
-    sha256 "e8e153f0001ae8b711c4f63c9268d2c3a553dbd342805e187a3bc214cac3c3ad"
+    url "https://github.com/degoya/rBrowser/releases/download/v0.9.16/rbrowser-0.9.16-macos-x86_64.zip"
+    sha256 "ce0b917a00153dec504b0bd38864e5a7143d453f78974b164ec8f63ce72633e0"
   end
 
   name "rBrowser"
