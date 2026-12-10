@@ -6,9 +6,9 @@
 class Rbrowser < Formula
   desc "Development browser that shows every breakpoint of a site at once"
   homepage "https://github.com/degoya/rBrowser"
-  url "https://github.com/degoya/rBrowser/releases/download/v0.9.22/rbrowser-0.9.22-linux-x64.tar.gz"
-  sha256 "bae6be6b3937ab108660f07f9d431eef6933f486d911953f2190922d7bd2590b"
-  version "0.9.22"
+  url "https://github.com/degoya/rBrowser/releases/download/v0.9.23/rbrowser-0.9.23-linux-x64.tar.gz"
+  sha256 "4d9c8aad69f7e72d245b5c9a8be98299a80d09ab5f7b9c9560e2b65a8ce879b4"
+  version "0.9.23"
   license "GPL-3.0-or-later"
 
   livecheck do
